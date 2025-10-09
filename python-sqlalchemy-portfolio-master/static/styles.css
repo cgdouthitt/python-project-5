@@ -306,6 +306,11 @@ Contact
     color: var(--accent);
 }
 
+#contact ul {
+    list-style: none;
+    padding-left: 0;
+}
+
 #contact  h2 {
     margin-bottom: 2rem;
 }
@@ -613,9 +618,17 @@ Media Queries
     }
 
     #skills ul {
-        -webkit-column-count: 2;  /* Chrome/Opera, Safari */
-        -moz-column-count: 2; /* Mozilla Firefox */
-        column-count: 2;
+        -webkit-column-count: 3;  /* Chrome/Opera, Safari */
+        -moz-column-count: 3; /* Mozilla Firefox */
+        column-count: 1;
+        margin-left: 15%;
+        margin-right: 15%;
+    }
+
+    #skills ul ul {
+        -webkit-column-count: 1; /* Chrome/Opera, Safari */
+        -moz-column-count: 1; /* Mozilla Firefox */
+        column-count: 1;
         margin-left: 15%;
         margin-right: 15%;
     }

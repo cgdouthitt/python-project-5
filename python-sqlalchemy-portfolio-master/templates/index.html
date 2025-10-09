@@ -1,0 +1,101 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+    <section class="header">
+        <h1>Software Engineer</h1>
+        <p>I love turning complex problems into clean, efficient code.</p>
+        <img src="{{ url_for('static', filename='images/profilepic.jpg') }}" alt="Headshot of myself">
+    </section>
+    <section id="skills">
+        <i class="fas fa-laptop-code"></i>
+        <h2>Skills</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <h1>Languages</h1>
+                <ul>
+                    <li>Python</li>
+                    <li>JavaScript</li>
+                    <li>React</li>
+                    <li>SQL</li>
+                    <li>MySQL</li>
+                    <li>HTML/CSS</li>
+                    <li>C++</li>
+                    <li>C#</li>
+                    <li>PHP</li>
+                    <li>Java</li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h1>Technologies</h1>
+                <ul>
+                    <li>Flask</li>
+                    <li>SQLAlchemy</li>
+                    <li>.NET</li>
+                    <li>JDE</li>
+                    <li>GitHub</li>
+                    <li>Visual Studio Code</li>
+                    <li>Microsoft Office</li>
+                    <li>SSH</li>
+                    <li>UNIX/Linux</li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h1>Concepts</h1>
+                <ul>
+                    <li>OOP</li>
+                    <li>Data Structures & Algorithms</li>
+                    <li>REST APIs</li>
+                    <li>MVC</li>
+                    <li>Unit Testing</li>
+                    <li>Agile</li>
+                    <li>CI/CD</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <div id="triangle3"></div>
+        <i class="fas fa-file-code"></i>
+        <h2>Projects</h2>
+        <div id="project-list">
+            {% for project in projects %}
+            <div id="project1" class="a-project">
+                <a href="{{url_for('project', id=project.id)}}"><h3>{{ project.title }}</h3></a>
+                <a href="{{ project.git_link }}" target="_blank" class="github-btn">
+                    <i class="fab fa-github"></i>
+                    View on GitHub
+                </a>
+                <p>
+                    {{ project.description }} 
+                </p>
+                <p>
+                    Skills: {{ project.skills }}
+                </p>
+            </div>
+            {% endfor %}
+        </div>
+        <div id="triangle4"></div>
+    </section>
+    <section id="contact">
+        <i class="fas fa-paper-plane"></i>
+        <h2>Contact Me</h2>
+        <p>
+            I'm always open to new opportunities, collaborations, or just connecting with fellow developers!
+            Feel free to reach out if you have questions about my work, want to discuss a project, or are interested in working
+            together.
+        </p>
+        <ul>
+            <li>
+                <i class="fas fa-envelope"></i>
+                cgdouthitt@gmail.com
+            </li>
+            <li>
+                <i class="fab fa-linkedin"></i>
+                <a href="https://www.linkedin.com/in/cameron-douthitt-08ba65157/" target="_blank">LinkedIn</a>
+            </li>
+            <li>
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/cgdouthitt" target="_blank">GitHub</a>
+            </li>   </ul>
+    </section>
+{% endblock %}

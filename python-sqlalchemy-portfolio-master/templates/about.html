@@ -1,0 +1,22 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+    <section class="header">
+        <h1>Cameron Douthitt</h1>
+        <p>I am looking for a challenging and rewarding career in software engineering</p>
+        <img src="{{ url_for('static', filename='images/profilepic.jpg') }}" alt="Hobby Photo">
+    </section>
+    <section id="about-page">
+        <div id="triangle7"></div>
+        <div id="triangle8"></div>
+        <h2>Professional Summary</h2>
+        <p>
+            My name is Cameron Douthitt, a versatile software engineer with a passion for building clean, efficient, and scalable
+            applications. With experience across JavaScript, React, Python, and database-driven development—including integration
+            with JDE systems—I enjoy turning complex challenges into elegant technical solutions. My background in both computer
+            science and music education has given me a unique blend of analytical precision and creative problem-solving. I thrive
+            in collaborative, Agile environments where continuous learning and innovation drive results.
+        </p>
+        <a href="{{ url_for('static', filename='resume/Resume.pdf') }}" target='blank'><i class="far fa-file"></i>Resume</a>
+    </section>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<section class="header">
+  <h1>Project not found</h1>
+  <h3>I'm sorry but this project does not exist.</h3>
+  <img src="{{ url_for('static', filename='images/warning-8908707_1280.png') }}" alt="Not Found"><p>{{ msg }}</p>
+</section>
+</section>
+{% endblock %}
