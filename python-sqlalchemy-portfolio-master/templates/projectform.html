@@ -10,7 +10,7 @@
             <input type="text" name="title" id="title" placeholder="Project Name" {% if project.id %} value="{{ project.title }}" {% endif %} required>
             <label for="date">Completion Date</label>
             <input type="month" name="date" id="date" {% if project.id %} value="{{ project.completed.strftime('%Y-%m') }}" {% endif %} required>
-            <label for="description"></label>
+            <label for="description">Description</label>
             <textarea name="desc" id="description" cols="30" rows="20" placeholder="Description" required>{% if project.id %}{{ project.description }}{% endif %}</textarea>
             <label for="skills-list" id="skills-label">Skills</label>
             <p>Separate each skill by a comma</p>
